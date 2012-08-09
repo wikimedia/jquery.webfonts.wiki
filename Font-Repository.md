@@ -5,7 +5,7 @@ jQuery Webfonts extension provides a very flexible and extensible font repositor
 A font repository definition is a javascript object with the following structure
 ```javascript
 var exampleRepo = {
-    base : 'path/to/root_of_repo',
+    base : 'path/to/root_of_repo/',
     languages : {
         en : [ 'EnglishFont1', 'EnglishFont2' ],
         hi:  [ 'HindiFont1', 'HindiFont2', ...]
