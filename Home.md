@@ -11,6 +11,11 @@ jQuery WebFonts extension adds font embedding capability to jquery using the Web
 * Applies font based on the html `lang` attribute of the elements
 * Make sure the font defined using `font-family` style for any elements, either using inline css or external css' available for the reader. - without any extra code. See [Examples](https://github.com/santhoshtr/jquery.webfonts/wiki/Examples)
 
+## Usage
+
+* Identify the fonts you want to use in a web page or web site. Prepare a repository for that. Repository is nothing but information about the fonts given in javascript. See [more..](https://github.com/santhoshtr/jquery.webfonts/wiki/Font-Repository)
+* Bind the body of the page with webfonts, as shown in the quick example below. If you are interested in applying the font for a specific element, use proper jquery selectors. Eg: $('div#container').webfonts({/*options*/})
+
 ## Quick example
 
 ```javascript
@@ -28,3 +33,4 @@ var localRepository = {
 	};
 $('body').webfonts({ repository : localRepository });
 ```
+For more examples see [Examples](https://github.com/santhoshtr/jquery.webfonts/wiki/Examples) 
