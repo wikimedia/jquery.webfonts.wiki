@@ -11,3 +11,20 @@ jQuery WebFonts extension adds font embedding capability to jquery using the Web
 * Applies font based on the html `lang` attribute of the elements
 * Make sure the font defined using `font-family` style for any elements, either using inline css or external css' available for the reader. - without any extra code. See [Examples](https://github.com/santhoshtr/jquery.webfonts/wiki/Examples)
 
+## Quick example
+
+```javascript
+var localRepository = {
+	base : '../fonts/',
+	fonts : {
+	       "Rufscript" : {
+			eot : "Rufscript.eot",
+			ttf : "Rufscript.ttf",
+			woff : "Rufscript.woff",
+			version : "0.1"
+		},
+	    },
+	languages : { 	en : [ 'Rufscript']    }
+	};
+$('body').webfonts({ repository : localRepository });
+```
