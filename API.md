@@ -48,3 +48,7 @@ b) variant Optional font variant
 * return - String -The @font-face css rule for the arguments
 * description - For the given font family and optional variant, return @font-face css style
 
+## setRepository
+* arguments -  Object repository
+* return - None
+* description - set a font repository to work with the extension. See the Font repository documentation for the details
