@@ -11,7 +11,7 @@
 ## parse
 * arguments - None
 * return - None
-* description -
+* description - Parse the element for custom font-family styles and for nodes with different language than element. If there is a font-family style for the element- either inline or in a css class associated with the element, try to load that font. If there is no font-family style defined, see the lang attribute match the lang attribute of the parent element. If not, load the default font for that language.
 
 ## reset
 * arguments - None
