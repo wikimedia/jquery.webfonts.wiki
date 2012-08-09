@@ -16,15 +16,32 @@
 ## reset
 * arguments - None
 * return - None
-* description -
+* description - Reset the elements font to its original font.
 
 ## load
-* arguments - None
+* arguments - String fontfamily - font family name
 * return - None
-* description -
+* description - Load a given font. It checks whether it is already loaded or not. If not loaded already, it gets the configuration from the repository, create the css and inject to the page.
 
 
 ## unbind
+* arguments - None
+* return - None
+* description - Unbind the jquery webfonts extension from an element
+
 ## list
+* arguments - Optional string langCode
+* return - Array of font names
+* description - Returns a list of font names supported by the current repository. If language is passed as argument, fonts for that language is returned
+
 ## languages
+* arguments - None
+* return - Array of language codes
+* description - Returns a list of languages supported by the current font repository
+
 ## getCSS
+* arguments -  
+a) fontFamily The font-family name
+b) variant Optional font variant
+* return - String -The @font-face css rule for the arguments
+* description - For the given font family and optional variant, return @font-face css style
