@@ -1,3 +1,5 @@
+The following are the apis provided by the $.fn.webfonts prototype. Detailed documentation is given below. The methods can be overridden or extended to meet custom requirement with jquery.webfonts.
+
 ## init
 * arguments - None
 * return - None
@@ -45,3 +47,4 @@ a) fontFamily The font-family name
 b) variant Optional font variant
 * return - String -The @font-face css rule for the arguments
 * description - For the given font family and optional variant, return @font-face css style
+
