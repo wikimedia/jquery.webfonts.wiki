@@ -4,9 +4,9 @@
 * description - Initializes the extension. This method applies a default font for the language of the element. Language of the element is `lang` attribute of the node or `lang` attribute of the html element. After that, it parses the whole element subnodes. See [parse](#parse) method. The `init` method is called from `Constructor` of the webfonts extension. 
 
 ## apply
-* arguments - None
+* arguments - a) fontFamily, b) Optional $element
 * return - None
-* description -
+* description - apply a font to the current element. If an optional jquery object `$element` passed, use that. This method adds an inline style `font-family: fontFamily, fallbacks` to the the element. Default font fallbacks are `'Helvetica', 'Arial', 'sans-serif'`. Font fall back can be changed using the option `fontStack`
 
 ## parse
 * arguments - None
